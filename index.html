@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>더 퀘스천 월드 | The Question World</title>
+<meta name="description" content="분홍빛 밤, 바다를 향해 걷는 스노우와 섀도우의 그림 이야기. 오늘은 누가 누구의 길을 비춰 줄까?">
+<meta property="og:type" content="website">
+<meta property="og:title" content="더 퀘스천 월드 | The Question World">
+<meta property="og:description" content="분홍빛 밤, 바다를 향해 걷는 스노우와 섀도우의 그림 이야기">
+<meta property="og:image" content="https://pointnline.github.io/the-q-world/img/work07.jpg">
+<meta property="og:url" content="https://pointnline.github.io/the-q-world/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/profile.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fbf4f6,#17111d);
+--card:light-dark(#ffffff,#231a2b);
+--ink:light-dark(#2a1f30,#f4ecf3);
+--sub:light-dark(#6f5f72,#c3b3c4);
+--line:light-dark(#ecdfe5,#3a2c44);
+--pink:light-dark(#c93c70,#f07aa5);
+--soft:light-dark(#fde8ef,#3a2333)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Pretendard,"Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+main{max-width:440px;margin:0 auto;padding:0 16px 40px}
+.hero{margin:0 -16px;position:relative;height:250px;overflow:hidden}
+.hero img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 38%}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:70px;background:linear-gradient(transparent,var(--bg))}
+.prof{text-align:center;margin-top:-52px;position:relative;z-index:1}
+.avatar{width:92px;height:92px;border-radius:50%;margin:0 auto;background:var(--card);border:3px solid var(--card);box-shadow:0 0 0 1px var(--line);overflow:hidden}
+.avatar img{width:100%;height:100%;object-fit:cover;display:block}
+h1{font-size:28px;line-height:1.15;margin:12px 0 2px;font-weight:800}
+.en{font-size:13px;letter-spacing:.18em;color:var(--sub);margin:0 0 10px}
+.bio{color:var(--sub);margin:0 auto;max-width:30em}
+.handles{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.chip{font-size:14px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;gap:6px}
+section{margin-top:34px}
+section[hidden]{display:none}
+h2{font-size:20px;line-height:1.25;margin:0 0 4px;font-weight:700}
+.lead{color:var(--sub);margin:0 0 14px;font-size:15px}
+.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 16px 6px;margin:0 -16px;scroll-padding-inline:16px;scrollbar-width:none}
+.art{flex:0 0 72%;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;color:inherit;text-decoration:none;display:block}
+.art .img{aspect-ratio:4/5;background:var(--soft)}
+.art .img img{width:100%;height:100%;object-fit:cover;display:block}
+.art p{margin:0;padding:10px 12px;font-size:15px;font-weight:600}
+.art small{display:block;color:var(--sub);font-size:13px;font-weight:400}
+.railnav{display:flex;gap:8px;justify-content:flex-end;margin-top:8px}
+.railnav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;cursor:pointer}
+.cards{display:grid;gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.card h3{margin:0 0 4px;font-size:17px}
+.card p{margin:0;color:var(--sub);font-size:15px}
+.law{list-style:none;margin:16px 0 0;padding:0 0 0 22px;position:relative}
+.law::before{content:"";position:absolute;left:6px;top:8px;bottom:8px;width:1px;background:var(--ink);opacity:.35}
+.law li{position:relative;padding:6px 0 10px;font-size:15px}
+.law li::before{content:"";position:absolute;left:-21px;top:12px;width:11px;height:11px;border-radius:50%;background:var(--d)}
+.btn{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;color:var(--ink);text-decoration:none;min-height:56px;margin-bottom:10px}
+.btn span{color:var(--sub);font-size:13px;text-align:end}
+.btn.main{background:var(--pink);border-color:var(--pink);color:#fff;font-weight:700}
+.btn.main span{color:#fff;opacity:.9}
+.small{font-size:13px;color:var(--sub);margin:6px 0 0}
+:focus-visible{outline:2px solid var(--pink);outline-offset:2px}
+footer{margin-top:36px;text-align:center;font-size:13px;color:var(--sub);border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<main>
+  <div class="hero"><img src="img/work07.jpg" alt="분홍빛 하늘 아래 마른 강바닥을 따라 걷는 섀도우와 스노우" fetchpriority="high"></div>
+
+  <div class="prof">
+    <div class="avatar"><img src="img/profile.jpg" alt="물가에 앉은 섀도우와 눈꽃 횃불을 든 스노우"></div>
+    <h1>더 퀘스천 월드</h1>
+    <p class="en">THE QUESTION WORLD</p>
+    <p class="bio">분홍빛 밤, 바다를 향해 걷는 스노우와 섀도우.<br>오늘은 누가 누구의 길을 비춰 줄까?</p>
+    <div class="handles" id="handles"></div>
+  </div>
+
+  <section id="works">
+    <h2>첫 여정</h2>
+    <p class="lead">숲에서 처음 만난 둘이 바다에 닿기까지, 아홉 장면. 그림을 누르면 인스타그램 게시물로 이어집니다.</p>
+    <div class="rail" id="rail" tabindex="0" aria-label="첫 여정 그림"></div>
+    <div class="railnav"><button type="button" id="prev" aria-label="이전 그림">‹</button><button type="button" id="next" aria-label="다음 그림">›</button></div>
+  </section>
+
+  <section id="chars">
+    <h2>캐릭터</h2>
+    <p class="lead">두 존재, 하나의 길.</p>
+    <div class="cards">
+      <div class="card"><h3>스노우 SNOW</h3><p>작고 하얀 아이. 처음엔 겁이 많지만, 다음 걸음은 언제나 스스로 내딛습니다. 눈꽃 횃불로 친구의 길을 비춥니다.</p></div>
+      <div class="card"><h3>섀도우 SHADOW</h3><p>검은 털의 커다란 존재. 흰 두 눈으로 스노우를 지켜보고, 길을 막는 것 앞에 먼저 섭니다. 하지만 길을 대신 걸어 주지는 않습니다.</p></div>
+      <div class="card"><h3>길 위의 풍경</h3><p>분홍 가지에 파란 잎이 달린 숲, 언덕 위 오두막, 마른 강, 돌의 창. 그리고 그 끝의 바다.</p></div>
+    </div>
+    <ol class="law" id="law" aria-label="세계의 약속"></ol>
+  </section>
+
+  <section id="films">
+    <h2>이어 보기</h2>
+    <p class="lead">새 장면은 인스타그램에 먼저 올라옵니다.</p>
+    <div id="filmlinks"></div>
+  </section>
+
+  <section id="goods" hidden>
+    <h2>굿즈 대기 신청</h2>
+    <p class="lead">스노우를 일상으로. 첫 굿즈 소식을 가장 먼저 받아보세요.</p>
+    <div id="goodslink"></div>
+    <p class="small">신청은 외부 신청서에서 받습니다. 수집 항목과 보관 기간은 신청서 첫 화면에 안내합니다.</p>
+  </section>
+
+  <section id="collab">
+    <h2>협업 문의</h2>
+    <p class="lead">전시, 콜라보, 캐릭터 라이선스 제안을 기다립니다.</p>
+    <div id="maillink"></div>
+  </section>
+
+  <footer id="foot"></footer>
+</main>
+<script>
+{
+/* ===== 설정: 값을 채우면 해당 버튼·섹션이 자동으로 나타납니다 (빈 값은 숨김) ===== */
+const CONFIG = {
+  instagram: "the_q__world",   // 인스타 아이디, @ 없이
+  youtube: "",                 // 유튜브 채널 주소 전체 (생기면 채우기)
+  reels: "",                   // 대표 릴스 주소 전체 (생기면 채우기)
+  formUrl: "",                 // 굿즈 대기 신청서 주소 (구글 폼 등, 생기면 채우기)
+  email: "",                   // 공개해도 되는 문의 이메일 (비우면 인스타 DM으로 안내)
+  copyright: "© 2026 The Question World",
+  works: [                     // 첫 여정 9장 (img/workNN.jpg, 인스타 게시물 링크)
+    { img: "img/work01.jpg", title: "01 첫 만남",      note: "숲이 눈을 깜빡였다.",                 url: "https://www.instagram.com/the_q__world/p/Dg1xuoiiFBC/" },
+    { img: "img/work02.jpg", title: "02 바위 뒤에서",  note: "한쪽 눈만 빼꼼 내밀었다.",            url: "https://www.instagram.com/the_q__world/p/Dg1x18OCEb3/" },
+    { img: "img/work03.jpg", title: "03 기다리는 쪽",  note: "이번엔 스노우가 먼저 멈춰서 기다렸다.", url: "https://www.instagram.com/the_q__world/p/Dg1x6eei6Ch/" },
+    { img: "img/work04.jpg", title: "04 작은 불빛",    note: "뒤따라오는 커다란 발도 길을 볼 수 있게.", url: "https://www.instagram.com/the_q__world/p/Dg1x_Z2icKh/" },
+    { img: "img/work05.jpg", title: "05 달을 태운 잎", note: "저 작은 배가 달까지 갈 수 있을까?",    url: "https://www.instagram.com/the_q__world/p/Dg1yBq0iCLY/" },
+    { img: "img/work06.jpg", title: "06 풀 너머",      note: "둘은 이제 같은 높이에서 길을 찾았다.", url: "https://www.instagram.com/the_q__world/p/Dg1yE6FiarX/" },
+    { img: "img/work07.jpg", title: "07 마른 강",      note: "가느다란 달빛을 따라 작은 발이 먼저.",  url: "https://www.instagram.com/the_q__world/p/Dg1yHnLi1wg/" },
+    { img: "img/work08.jpg", title: "08 돌의 창",      note: "세상에서 제일 넓은 물이 보였다.",      url: "https://www.instagram.com/the_q__world/p/Dg1ySR_iSkU/" },
+    { img: "img/work09.jpg", title: "09 바다",         note: "이번엔 스노우가 먼저 인사했다.",       url: "https://www.instagram.com/the_q__world/p/Dg1yVZliX2v/" }
+  ]
+};
+/* ================================================================================== */
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const okUrl = u => /^https:\/\//.test(u || "");
+const ig = CONFIG.instagram.replace(/^@/, "");
+const igUrl = "https://www.instagram.com/" + encodeURIComponent(ig) + "/";
+const a = (url, inner, cls) => `<a class="${cls}" href="${esc(url)}" target="_blank" rel="noopener">${inner}</a>`;
+
+document.getElementById("handles").innerHTML =
+  a(igUrl, "인스타그램 @" + esc(ig), "chip") +
+  (okUrl(CONFIG.youtube) ? a(CONFIG.youtube, "유튜브", "chip") : "");
+
+const rail = document.getElementById("rail");
+rail.innerHTML = CONFIG.works.map(w =>
+  `<a class="art" href="${esc(okUrl(w.url) ? w.url : igUrl)}" target="_blank" rel="noopener"><div class="img"><img src="${esc(w.img)}" alt="${esc(w.title)}" loading="lazy"></div><p>${esc(w.title)}<small>${esc(w.note)}</small></p></a>`
+).join("");
+const step = d => { const c = rail.querySelector(".art"); if (c) rail.scrollBy({ left: d * (c.offsetWidth + 12), behavior: "smooth" }); };
+document.getElementById("prev").onclick = () => step(-1);
+document.getElementById("next").onclick = () => step(1);
+rail.addEventListener("keydown", e => { if (e.key === "ArrowLeft") step(-1); if (e.key === "ArrowRight") step(1); });
+
+const dots = ["#e8452c","#f2a33a","#5bbf6a","#3fa7d6","#a35bd6"];
+const laws = ["하늘은 언제나 분홍빛 저녁 또는 밤","모든 그림에는 길과 나아가는 방향이 있다","섀도우가 막아 줘도, 다음 걸음은 스노우가 내딛는다","달이 뜨는 밤은 언제나 보름달"];
+document.getElementById("law").innerHTML = laws.map((l, i) => `<li style="--d:${dots[i]}">${l}</li>`).join("");
+
+document.getElementById("filmlinks").innerHTML =
+  a(igUrl, `인스타그램에서 이어 보기 <span>@${esc(ig)}</span>`, "btn main") +
+  (okUrl(CONFIG.reels) ? a(CONFIG.reels, `릴스 <span>보러 가기</span>`, "btn") : "") +
+  (okUrl(CONFIG.youtube) ? a(CONFIG.youtube, `유튜브 동화 시리즈 <span>보러 가기</span>`, "btn") : "");
+
+if (okUrl(CONFIG.formUrl)) {
+  document.getElementById("goodslink").innerHTML = a(CONFIG.formUrl, `대기 신청하기 <span>모자 · 그 밖의 굿즈</span>`, "btn main");
+  document.getElementById("goods").hidden = false;
+}
+
+document.getElementById("maillink").innerHTML = CONFIG.email
+  ? `<a class="btn" href="mailto:${esc(CONFIG.email)}">이메일 <span>${esc(CONFIG.email)}</span></a>`
+  : a("https://ig.me/m/" + encodeURIComponent(ig), `인스타그램 DM 보내기 <span>@${esc(ig)}</span>`, "btn");
+
+document.getElementById("foot").innerHTML = esc(CONFIG.copyright) + "<br>그림과 이야기의 권리는 작가에게 있습니다.";
+}
+</script>
+</body>
+</html>
